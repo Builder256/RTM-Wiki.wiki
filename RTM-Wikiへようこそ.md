@@ -1,2 +1,2 @@
-# RTM Wikiへようこそ
+# RTM Wikiとは？
 このwikiはNGT5479氏によるmod、RealTrainModの様々な機能やアドオンについての究極の情報源を目指しています。
