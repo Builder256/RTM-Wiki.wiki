@@ -1,12 +1,12 @@
 # RTM Wikiとは
-このwikiはngt5479氏によるmod、RealTrainModの様々な機能やアドオンについての究極の情報源を目指しています。
+このwikiはngt5479氏によって開発されたMod、RealTrainMod（通称RTM）の様々な機能やアドオンについての究極の情報源を目指しています。
 
 ## 既存のRealTrainMow Wikiとはどう違うの？
 たこたこ焼き氏によって運営されている realtrainmodWiki は初心者向けの側面がある一方、RTM Wikiでは中級者以上のユーザーやアドオン開発者に向けたさらにディープでマニアックな情報を掲載したいと考えています。
 
 # RealTrainModとは
 
-「RealTrainMod」通称「RTM」は、日本人のngt5479氏によって作成されたMinecraft Java Editionの鉄道Modです。  
+「RealTrainMod」通称「RTM」は、日本人のngt5479氏によって開発されたMinecraft Java Editionの鉄道Modです。  
 
 これまでの他の鉄道Modと最も異なる点は、完全に実寸大の鉄道車両が追加される点です。一般のゲームや映像作品などに使われているobj形式やmqo形式の3Dモデルをロードすることが可能であるため、実在する鉄道車両を細部まで忠実に再現することが可能となっています。
 
