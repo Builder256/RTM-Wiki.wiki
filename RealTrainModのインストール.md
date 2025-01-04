@@ -69,7 +69,7 @@ fixRTMは、anatawa12氏によって作成されたRealTrainModの不具合修�
 
 3. ダウンロードした`.jar`ファイルをmodsフォルダに移動
 
-4. Minecraftを起動しRealTrainModが追加されていることを確認してください
+4. Minecraftを起動しMod一覧にRealTrainModが追加されていることを確認してください
 
 ### KaizPatchXを使用する場合（for Minecraft 1.7.10）
 
@@ -77,7 +77,7 @@ fixRTMは、anatawa12氏によって作成されたRealTrainModの不具合修�
 
 2. ダウンロードした`.jar`ファイルをmodsフォルダに移動
 
-3. Minecraftを起動しRealTrainModが追加されていることを確認してください
+3. Minecraftを起動しMod一覧にRealTrainModが追加されていることを確認してください
 
 ### fixRTMを使用する場合（for Minecraft 1.12.2）
 
@@ -87,4 +87,4 @@ fixRTMは、anatawa12氏によって作成されたRealTrainModの不具合修�
 
 3. ダウンロードした`.jar`ファイルをmodsフォルダに移動
 
-4. Minecraftを起動しバグが修正されていることを確認してください
+4. Minecraftを起動しMod一覧にfixRTMが追加されていることを確認してください
