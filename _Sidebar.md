@@ -1,1 +1,3 @@
 # [トップページ](../wiki)
+
+## [RealTrainModのインストール](../RealTrainModのインストール)
