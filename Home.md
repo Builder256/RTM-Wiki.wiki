@@ -1,8 +1,8 @@
 # RTM Wikiとは
 このwikiはngt5479氏によるmod、RealTrainModの様々な機能やアドオンについての究極の情報源を目指しています。
 
-## 既存のrealtrainmodWikiとはどう違うの？
-たこたこ焼き氏によって運営されているRealTrainMod Wikiは初心者向けの側面がある一方、RTM Wikiでは中級者以上のユーザーやアドオン開発者に向けたさらにディープでマニアックな情報を掲載したいと考えています。
+## 既存のRealTrainMow Wikiとはどう違うの？
+たこたこ焼き氏によって運営されている realtrainmodWiki は初心者向けの側面がある一方、RTM Wikiでは中級者以上のユーザーやアドオン開発者に向けたさらにディープでマニアックな情報を掲載したいと考えています。
 
 # RealTrainModとは
 
