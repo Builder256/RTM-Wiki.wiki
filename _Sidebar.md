@@ -2,6 +2,8 @@
 
 ### [RealTrainModのインストール](../wiki/RealTrainModのインストール)
 
+### [JSONファイルの設定項目](../wiki/JSONファイルの設定項目)
+
 ### [Tips](../wiki/Tips)
 
 ### [用語集](../wiki/用語集)
