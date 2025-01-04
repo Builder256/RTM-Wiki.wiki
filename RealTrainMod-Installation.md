@@ -1,6 +1,6 @@
 ## 手っ取り早くダウンロードリンクが欲しいという人へ
 
-以下で説明する内容をすでに理解している方向け
+以下で説明する内容をすでに理解している方向け。
 
 | 1.7.10 | - |
 | --- | --- |
@@ -18,13 +18,13 @@
 
 # RealTrainModのインストール方法
 
-[はじめてのRTM【初期導入編】 【RealTrainMod】| RTM Addon Search](https://rtmaddon-search.com/how_to_rtm/)も参考にしてください
+[はじめてのRTM【初期導入編】 【RealTrainMod】| RTM Addon Search](https://rtmaddon-search.com/how_to_rtm/) も参考にしてください。
 
 ## 前提条件
 * 正規ライセンス品のMinecraft Java Editionを所有している
 * Modの危険性を理解している
 * 手動でダウンロード、適用するMinecraftのModを使用したことがある  
-  自動でModのダウンロード、適用が行われるランチャーでのみModをプレイしたことがある方は、公式ランチャーでの手動のModのインストール方法を学んでからRealTrainModをプレイするのをおすすめします。
+  自動でModのダウンロード、適用が行われるランチャーでのみModをプレイしたことがある方は、公式ランチャーでの手動のModのインストール方法を学んでからRealTrainModをプレイすることをおすすめします。
 
 ## RealTrainModの対応環境
 
@@ -40,13 +40,13 @@
 
 ### KaizPatchX
 
-* KaizPatchXは、Kaiz_JP氏によって作成されたRealTrainModのフォーク版です
+* KaizPatchXは、Kaiz_JP氏によって開発されたRealTrainModのフォーク版です
 * 1.7.10版のRTM、NGTLib、MCTEを内包しており、不具合修正に加え、後のバージョンで追加された機能も移植されています
 * 移植された機能を必要とする追加アドオンもあるため、純正ではなくこちらを使用するのをおすすめします
 
 ### fixRTM
 
-* fixRTMは、anatawa12氏によって作成されたRealTrainModの不具合修正Modです
+* fixRTMは、anatawa12氏によって開発されたRealTrainModの不具合修正Modです
 * 1.12.2版のRealTrainModに対応しており、通常のRealTrainModの不具合を修正することを目指しています
 * 多くの不具合が修正されているため、純正のRealTrainModに加えこちらを併用するのをおすすめします
 
