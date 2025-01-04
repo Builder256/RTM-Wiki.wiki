@@ -10,6 +10,6 @@
 
 ### [用語集](../wiki/Term)
 
-### [（仮設）リンク集](../wiki/Links)
+### [リンク集](../wiki/Links)
 
 ### [編集者向け](../wiki/For-editors)
