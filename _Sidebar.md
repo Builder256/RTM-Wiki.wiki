@@ -30,6 +30,8 @@
 <dd><h3><a href="../wiki/Mod-Illustrate:-ATSAssistMod">ATSAssistMod解説</a></h3></dd>
 </dl>
 
+### [RealTrainMod関連Mod](../wiki/Related-Mods)
+
 ### [よくある？質問と回答](../wiki/FAQ)
 
 ### [Tips](../wiki/Tips)
