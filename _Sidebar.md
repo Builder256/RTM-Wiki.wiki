@@ -15,6 +15,7 @@
 <dd><h3><a href="../wiki/Script-Outline">スクリプト解説【概説】<a/></h3></dd>
 <dd><h3><a href="../wiki/RenderScript-Basic">描画スクリプト解説【基礎編】<a/></h3></dd>
 <dd><h3><a href="../wiki/SoundScript-Basic">音声スクリプト解説【基礎編】<a/></h3></dd>
+<dd><h3><a href="../wiki/Script-Useful-Functions">スクリプト関数集<a/></h3></dd>
 </dl>
 
 ## アドオン解説
