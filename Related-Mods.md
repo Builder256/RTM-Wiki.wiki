@@ -80,4 +80,4 @@ RealTrainModの車両の線路の状態や、在線位置などをウェブペ�
 * KaizPatchX v1.3RC またはそれ以降が必要
 
 ### リンク
-* GitHub https://github.com/WebCTC/WebCTC
+* GitHub：https://github.com/WebCTC/WebCTC
