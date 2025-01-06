@@ -78,3 +78,6 @@ RealTrainModの車両の線路の状態や、在線位置などをウェブペ�
 ### 対応バージョン
 * Minecraft 1.7.10 Forge 10.13.4.1614
 * KaizPatchX v1.3RC またはそれ以降が必要
+
+### リンク
+* GitHub https://github.com/WebCTC/WebCTC
