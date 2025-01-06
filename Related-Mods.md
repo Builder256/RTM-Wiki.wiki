@@ -1,6 +1,6 @@
-# RealTrainMod関連Mod
+# 関連Mod
 
-RealTrainModと同時に使用すると有用と思われるMod
+RealTrainModと同時に使用すると有用と思われるMod。
 
 ## ATSAssistMod
 
