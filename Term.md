@@ -18,7 +18,7 @@ RTMの制作者、ngt5479氏のこと。
 特にRealTrainModを中心にイベント企画や映像企画などを手広く展開するサークル「箱日本観光振興局」のこと。
 瀬田、七島鯖等メンバーで構成。
 競走研、咲島祭などRTMの大型イベントを主催する団体です。
-参考：[[箱日本観光振興局 | RealTrainMod企画サークル](https://boxjapan.info/)](https://boxjapan.info/)
+参考：[箱日本観光振興局 | RealTrainMod企画サークル](https://boxjapan.info/)](https://boxjapan.info/)
 
 ## て行
 
