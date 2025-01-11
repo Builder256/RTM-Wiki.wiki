@@ -12,6 +12,20 @@ RTMのフォーク、KaizPatchXのこと。
 ### 総統
 RTMの制作者、ngt5479氏のこと。
 
+## は行
+
+### 箱振
+特にRealTrainModを中心にイベント企画や映像企画などを手広く展開するサークル「箱日本観光振興局」のこと。
+瀬田、七島鯖等メンバーで構成。
+競走研、咲島祭などRTMの大型イベントを主催する団体です。
+参考：[[箱日本観光振興局 | RealTrainMod企画サークル](https://boxjapan.info/)](https://boxjapan.info/)
+
+## て行
+
+### 鉄総
+日本ではあまり知られていないFacebookグループ、現在最大の台湾フォーラムコミュニティ。
+参考：[【Minecraft】Railway Mod 鐵路總局](https://www.facebook.com/groups/158533211228170/?notif_id=1736598322517572)
+
 ## 英字
 
 ### ATSA
@@ -41,4 +55,5 @@ RealTrainModの正式な略称。「RTMMOD」「リアルトレインMOD」「Re
 
 ### WebCTC
 Kaiz_JP氏より配布されているRTMの線路や在線位置をWeb上で確認、操作できるようになるMod。
+
 
