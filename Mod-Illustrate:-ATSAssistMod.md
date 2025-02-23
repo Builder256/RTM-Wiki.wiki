@@ -1,3 +1,1 @@
-# ATSAssistMod解説
-
-こちらも参照：[ATSAssistMod Manual](https://github.com/Kai-Z-JP/ATSAssistMod/blob/master/document/ATSAssistMod1.4.0_Manual.pdf)
+# 移住しました：https://rtmwiki.kotl.io/ja/mod-usage/ats-assist-mod
